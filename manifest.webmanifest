@@ -3,7 +3,7 @@
   "name": "G検定 手もと辞典",
   "short_name": "G検定 辞典",
   "lang": "ja",
-  "description": "SK-AI LAB 第1号。331用語の学習辞典。",
+  "description": "SK-AI LAB 第1号。465用語の学習辞典。",
   "scope": "./",
   "start_url": "./",
   "display": "standalone",
