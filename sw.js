@@ -1,5 +1,5 @@
-// SK-AI LAB / G検定 手もと辞典 Ver.1.7
-const CACHE = 'sk-ai-lab-g-kentei-v1.7-20261229';
+// SK-AI LAB / G検定 手もと辞典 Ver.1.8
+const CACHE = 'sk-ai-lab-g-kentei-v1.8-20261230';
 const ROOT = new URL('./', self.location.href).href;
 const INDEX = new URL('index.html', ROOT).href;
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
